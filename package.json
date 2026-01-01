@@ -1,0 +1,22 @@
+{
+  "name": "project_management",
+  "version": "1.0.0",
+  "description": "a project management api",
+  "keywords": [
+    "anunay",
+    "learning",
+    "backend",
+    "api"
+  ],
+  "license": "ISC",
+  "author": "Anunay Naman",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node index.js"
+  },
+  "devDependencies": {
+    "prettier": "3.7.4"
+  }
+}
